@@ -29,12 +29,15 @@ All notes focus purely on architecture, root-cause isolation, and defensive/diag
 
 Track	Topic / Desensitized Case Study	Depth	Status
 Mobile Diagnostics	Mobile HTTPS Debugging Checklist: Android 7–15 CA Pitfalls & 3-Step Proxy Isolation	Foundation	✅ Published
-Cross-Platform	Flutter Networking Internals: Why iOS VPN Capture Works While Android Stays Silent	Intermediate	✍️ Drafting
+Cross-Platform	Flutter Networking Internals: Why iOS VPN Capture Works While Android Stays Silent	Intermediate	✅ Published
 Methodology	The 5-Layer Mobile Network Diagnostics Map (L0 Proxy → L4 Kernel Observation)	Architecture	✍️ Planned
 Kernel Tracing	Non-Intrusive TLS Observation on Hardened Flutter Apps via Linux tracefs uprobe	Advanced	✅ Published (CN)
 Runtime Window	Analyzing Ultra-Short Initialization Windows (28ms Decision Gates) in Mobile Runtimes	Advanced	✅ Published (CN)
 Web Defense	Engineering Feasibility Modeling for Modern Web Protections (Akamai / Reese84 / Kasada / Turnstile)	Advanced	📌 Roadmap
 VM & Protocol	From Black-Box Guessing to Unified Timeline Tracing & Single-Variable Isolation	Advanced	📌 Roadmap
+📦 Open-Source Repositories / 开源项目与手册
+mobile-network-diagnostics-guide — 5-Layer Mobile Network Diagnostics & HTTPS/TLS Troubleshooting Guide (Android & iOS).
+qa-log-sanitizer — Zero-dependency Python CLI & library to scan and sanitize QA logs, HTTP traces, HAR captures, and JSON/JSONL files before sharing.
 🛠️ Daily Toolbox / 常用工具与技术栈
 text
 Languages      : Python · JavaScript / TypeScript · Go · C · Shell
